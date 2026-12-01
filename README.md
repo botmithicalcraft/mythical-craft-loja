@@ -126,7 +126,7 @@ footer{
 3. Informe seu nick do Minecraft para não ter engano.<br>
 4. Nossa equipe fará a entrega do seu kit!
 </div>
-<a class="discord" href="#" onclick="discordAlert(event)">ENTRAR NO DISCORD</a>
+<a class="discord" href="https://discord.gg/2ZNEsR5f5M" target="_blank">ENTRAR NO DISCORD</a>
 </div>
 </div>
 </section>
