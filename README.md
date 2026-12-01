@@ -3,76 +3,30 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MYTHICAL CRAFT - Loja</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MYTHICAL CRAFT | Loja</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;background:#080808;color:white;
- font-family:Arial,sans-serif;
-}
-header{
- background:#101010;text-align:center;
- padding:30px 12px;border-bottom:2px solid #a00000;
-}
-header h1{letter-spacing:3px;font-size:29px}
-header p{color:#888;margin-bottom:0}
-.hero{text-align:center;padding:35px 15px}
-.hero h2{font-size:25px}
-.hero p{color:#999}
-main{max-width:850px;margin:auto;padding:15px}
-.kit{
- background:#141414;border:1px solid #292929;
- border-radius:13px;padding:20px;margin-bottom:20px;
-}
-.kit h3{font-size:22px;margin-top:0}
-.price{color:#ff3333;font-size:26px;font-weight:bold;margin:15px 0}
-button,.discord{
- display:block;width:100%;padding:13px;
- background:#a90000;color:white;border:0;
- border-radius:8px;font-size:15px;font-weight:bold;
- text-align:center;text-decoration:none;cursor:pointer;
- margin-top:12px;
-}
-button:hover,.discord:hover{background:#d00000}
-.details{
- display:none;background:#1c1c1c;
- padding:15px;border-radius:9px;margin-top:15px;
-}
-.details.open{display:block}
-.items{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:9px;margin:15px 0;
-}
-.item{
- background:#292929;padding:12px 4px;
- text-align:center;border-radius:8px;font-size:12px;
-}
-.item img{
- width:38px;height:38px;object-fit:contain;
- image-rendering:pixelated;display:block;margin:0 auto 7px;
-}
-.pix{
- display:none;background:#101010;
- border:1px solid #333;padding:15px;
- border-radius:9px;margin-top:15px;
-}
-.pix.open{display:block}
-.pixkey{
- background:#252525;padding:13px;
- border-radius:7px;text-align:center;
- color:#aaa;overflow-wrap:anywhere;
-}
-.howto{
- background:#1c1c1c;padding:14px;
- border-radius:9px;margin-top:15px;
- line-height:1.7;
-}
-.small{color:#999;font-size:12px;text-align:center}
-footer{
- text-align:center;color:#777;
- padding:25px;border-top:1px solid #222;margin-top:30px;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:30px 15px;background:#101010;border-bottom:2px solid #b00000}
+header h1{font-size:30px;letter-spacing:3px}
+header p{color:#aaa;margin-top:8px}
+.hero{text-align:center;padding:45px 15px 30px}
+.hero h2{font-size:27px;margin-bottom:10px}
+.hero p{color:#aaa}
+main{max-width:900px;margin:auto;padding:20px}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.kit{background:#141414;border:1px solid #292929;border-radius:14px;padding:22px;text-align:center;transition:.2s}
+.kit:hover{border-color:#b00000;transform:translateY(-4px)}
+.kit h3{font-size:23px;margin:12px 0}
+.preco{color:#ff3333;font-size:27px;font-weight:bold;margin:15px 0}
+.itens{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.item{background:#202020;border-radius:9px;padding:10px 4px;font-size:11px;color:#ddd}
+.item img{width:38px;height:38px;object-fit:contain;image-rendering:pixelated;display:block;margin:0 auto 7px}
+button{width:100%;padding:13px;background:#b00000;color:white;border:0;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer}
+button:hover{background:#e00000}
+.aviso{color:#888;text-align:center;font-size:12px;margin-top:12px}
+footer{text-align:center;padding:25px;margin-top:35px;color:#777;border-top:1px solid #222}
 </style>
 </head>
 <body>
@@ -88,18 +42,13 @@ footer{
 </section>
 
 <main>
+<div class="kits">
 
-<!-- KIT DIAMANTE -->
 <section class="kit">
 <h3>💎 KIT DIAMANTE</h3>
-<p>Equipamentos completos de diamante.</p>
-<div class="price">R$ 2,00</div>
-
-<button onclick="toggle('diamante')">VER KIT</button>
-
-<div class="details" id="diamante">
-<h3>Conteúdo do Kit</h3>
-<div class="items">
+<p>Equipamentos completos de diamante</p>
+<div class="preco">R$ 2,00</div>
+<div class="itens">
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/diamond_helmet.png">Capacete</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/diamond_chestplate.png">Peitoral</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/diamond_leggings.png">Calça</div>
@@ -110,38 +59,16 @@ footer{
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/diamond_shovel.png">Pá</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/diamond_hoe.png">Enxada</div>
 </div>
-<p>🍎 2 packs de maçãs douradas (128 unidades).</p>
-<button onclick="buy('pixdiamante')">COMPRAR KIT</button>
-
-<div class="pix" id="pixdiamante">
-<h3>💳 PAGAMENTO VIA PIX</h3>
-<div class="price">R$ 2,00</div>
-<p>Chave PIX:</p>
-<div class="pixkey">CHAVE PIX SERÁ ADICIONADA AQUI</div>
-
-<div class="howto">
-<strong>📦 COMO RESGATAR SEU KIT</strong><br>
-1. Abra um ticket no servidor do Discord.<br>
-2. Envie o comprovante do PIX.<br>
-3. Informe seu nick do Minecraft para não ter engano.<br>
-4. Nossa equipe fará a entrega do seu kit!
-</div>
-<a class="discord" href="https://discord.gg/2ZNEsR5f5M" target="_blank">ENTRAR NO DISCORD</a>
-</div>
-</div>
+<p>+ 2 packs de maçãs douradas (128 unidades)</p>
+<br>
+<button onclick="alert('Entre em contato com a administração para comprar o Kit Diamante!')">COMPRAR KIT</button>
 </section>
 
-<!-- KIT NETHERITE -->
 <section class="kit">
 <h3>🔥 KIT NETHERITE</h3>
-<p>Equipamentos completos de netherite.</p>
-<div class="price">R$ 5,00</div>
-
-<button onclick="toggle('netherite')">VER KIT</button>
-
-<div class="details" id="netherite">
-<h3>Conteúdo do Kit</h3>
-<div class="items">
+<p>Equipamentos completos de netherite</p>
+<div class="preco">R$ 5,00</div>
+<div class="itens">
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/netherite_helmet.png">Capacete</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/netherite_chestplate.png">Peitoral</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/netherite_leggings.png">Calça</div>
@@ -152,48 +79,19 @@ footer{
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/netherite_shovel.png">Pá</div>
 <div class="item"><img src="https://mcasset.cloud/1.21.4/assets/minecraft/textures/item/netherite_hoe.png">Enxada</div>
 </div>
-<p>🍎 2 packs de maçãs douradas (128 unidades).</p>
-<button onclick="buy('pixnetherite')">COMPRAR KIT</button>
-
-<div class="pix" id="pixnetherite">
-<h3>💳 PAGAMENTO VIA PIX</h3>
-<div class="price">R$ 5,00</div>
-<p>Chave PIX:</p>
-<div class="pixkey">CHAVE PIX SERÁ ADICIONADA AQUI</div>
-
-<div class="howto">
-<strong>📦 COMO RESGATAR SEU KIT</strong><br>
-1. Abra um ticket no servidor do Discord.<br>
-2. Envie o comprovante do PIX.<br>
-3. Informe seu nick do Minecraft para não ter engano.<br>
-4. Nossa equipe fará a entrega do seu kit!
-</div>
-<a class="discord" href="#" onclick="discordAlert(event)">ENTRAR NO DISCORD</a>
-</div>
-</div>
+<p>+ 2 packs de maçãs douradas (128 unidades)</p>
+<br>
+<button onclick="alert('Entre em contato com a administração para comprar o Kit Netherite!')">COMPRAR KIT</button>
 </section>
 
-<p class="small">Os encantamentos não estão incluídos.</p>
+</div>
+<p class="aviso">Os encantamentos não estão incluídos.</p>
 </main>
 
 <footer>
 MYTHICAL CRAFT © 2026<br>
 Todos os direitos reservados.
 </footer>
-
-<script>
-function toggle(id){
- document.getElementById(id).classList.toggle('open');
-}
-function buy(id){
- document.getElementById(id).classList.add('open');
- document.getElementById(id).scrollIntoView({behavior:'smooth',block:'center'});
-}
-function discordAlert(event){
- event.preventDefault();
- alert('O convite do Discord será adicionado em breve!');
-}
-</script>
 
 </body>
 </html>
